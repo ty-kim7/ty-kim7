@@ -1,8 +1,5 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cloud-dark.webp">
-  <img src="assets/cloud-light.webp" width="100%" alt="Slowly drifting clouds drawn in dots">
-</picture>
+<img src="assets/terminal.svg" width="100%" alt="Terminal for ty-kim7 listing ai-serving, optimal-environments, idle-resources and cost-optimization. Beside it, a pixel-art cloud drops work onto sleeping servers and wakes them up.">
 
-I research and build cloud systems for AI services.
+## Cloud for AI
 
-My work is on infrastructure that automatically finds the right environment for each AI workload, and on cutting serving costs by using idle cloud resources.
+I research and build cloud systems for AI services. My work is on infrastructure that automatically finds the right environment for each AI workload, and on cutting serving costs by using idle cloud resources.
